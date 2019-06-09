@@ -1,7 +1,7 @@
-# Welcome to the ngx-baristamatic-demo wiki!
+# Welcome to the ngx-baristamatic-demo Wiki
 
-## Table of Contents:
+## Table of Contents
+
 * [Scratch sheet](https://github.com/guillermoarellano/ngx-baristamatic-demo/wiki/Scratch-sheet)
 * Technologies Used
 * Design Choices
-
