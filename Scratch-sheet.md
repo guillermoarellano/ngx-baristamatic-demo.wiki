@@ -35,6 +35,7 @@ UI Refactor work:
 - [ ] Use the CDK to implement proper Image Overlay
 - [ ] Use the Sizing Icons attributes for coffee icon - <https://fontawesome.com/how-to-use/on-the-web/styling/sizing-icons>
 - [ ] Report "pulse" bug to the contributors of the font-awesome Angular library.
+- [ ] Figure out how to do a Swipe Transition and implement
 
 Automated Testing:
 
