@@ -36,6 +36,7 @@ UI Refactor work:
 - [ ] Use the Sizing Icons attributes for coffee icon - <https://fontawesome.com/how-to-use/on-the-web/styling/sizing-icons>
 - [ ] Report "pulse" bug to the contributors of the font-awesome Angular library.
 - [ ] Figure out how to do a Swipe Transition and implement
+- [ ] Vertically center the horizontal cards when in Desktop viewport
 
 Automated Testing:
 
