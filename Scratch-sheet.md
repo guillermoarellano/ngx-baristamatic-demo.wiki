@@ -28,7 +28,8 @@ UI work:
 - [x] Currency pipe with 2 digits for dollar amount
 - [x] Improve the drink text so that it's centerd and wraps if longer than space
 - [x] Use CSS Grid for the two Nebular cards
-- [ ] Split the Menus Drink and Inventory screens into separate components ?? Do we really need that?
+- [x] Fix Bug with DrinksMenu presentational component not disabling buttons
+- [x] Split the Menus Drink and Inventory screens into separate components
 
 UI Refactor work:
 
