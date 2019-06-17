@@ -47,14 +47,23 @@ Automated Testing:
 
 DevOps work:
 
+- [x] Should not need to call refresh and getInventory when Restock is handled
+- [x] add the npm version package to the Footer information
+  - Used this code snippet in my code - <https://github.com/angular/angular-cli/issues/5190#issuecomment-286876167>
+  - Here's another method that could be followed -- <https://medium.com/@amcdnl/version-stamping-your-app-with-the-angular-cli-d563284bb94d>
+- [x] Travis auto deploy to Netlify
+  - Using this documentation - <https://www.laroberto.com/publishing-in-netlify-via-travisci/>
+  - Ended up using the Netlify-CLI - <https://cli.netlify.com/commands/deploy> | <https://www.netlify.com/docs/cli/> | <https://gist.github.com/steffencrespo/829d0900f3314acffe462f2e552dd3f6>
 - [ ] ng add Prettier integration
-- [ ] Travis auto deploy to Netlify
 - [ ] Travis auto run of automated tests
-- [ ] Should not need to call refresh and getInventory when Restock is handled
+- [ ] Add a changelog and semantic releases
+- [ ] Add Storybook for component documentation
+- [ ] Add Compodoc for code documentation
+- [ ] add Greenkeeper.io to keep the packages updated.
 
 Clean up work for back-end logic:
 
+- [x] Should not need to call refresh and getInventory when Restock is handled
+- [x] Get rid of the console.log statements and debug comments in back-end logic
 - [ ] Will need to fix the OOP aspect of the types code, bring in Menu class
 - [ ] Implement SOLID on the back end design
-- [ ] Should not need to call refresh and getInventory when Restock is handled
-- [ ] Get rid of the console.log statements and debug comments in back-end logic
